@@ -5,7 +5,11 @@ import flowbiteReact from "flowbite-react/plugin/vite";
 import path from "path";
 
 export default defineConfig({
-  plugins: [tailwindcss(), react(), flowbiteReact()],
+  plugins: [tailwindcss(), react({
+      babel: {
+        plugins: ['babel-plugin-react-compiler'],
+      },
+    }), flowbiteReact()],
   define: {
     'process.env': {}
   },
