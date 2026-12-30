@@ -12,9 +12,9 @@
   .wordspace {
     word-spacing: -3px;
   }
-  .side-h{
-    height: calc(100vh - 120px)
-  }
+}
+@utility side-h {
+  height: calc(100vh - 120px);
 }
 @font-face {
   font-family: "iransans";
