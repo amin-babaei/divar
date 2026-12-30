@@ -26,7 +26,7 @@ const customTheme = createTheme(
 const PaginationUI = ({ currentPage, onPageChange, totalPages }) => {
   return (
     <ThemeProvider theme={customTheme}>
-      <div className='flex justify-center mb-5 mt-15 sm:justify-end lg:justify-center lg:fixed lg:left-1/3 lg:right-1/3 lg:bottom-0 xl:bottom-1/4'>
+      <div className='flex justify-center mt-10 mb-10 sm:mr-72'>
         <Pagination
           dir='ltr'
           currentPage={currentPage}
